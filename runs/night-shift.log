@@ -1,0 +1,26 @@
+2026-12-22T13:21:14.206Z [main] start pid=20156
+2026-12-22T13:21:15.693Z [scout] read coverage for 31 files from Vitest json-summary; lowest: demo-app/src/address-validation.ts=0%, demo-app/src/analytics.ts=0%, demo-app/src/cart.ts=0%
+2026-12-22T13:21:15.694Z [writer] demo-app/src/address-validation.ts: try 1/2
+2026-12-22T13:22:16.824Z [writer] demo-app/src/address-validation.ts: tirion status=completed exit=0
+2026-12-22T13:22:18.435Z [checker] demo-app/src/address-validation.ts: PASS coverage 0% -> 100%
+2026-12-22T13:22:18.436Z [main] stopped after --limit 1
+2026-12-22T13:22:36.247Z [main] start pid=14844
+2026-12-22T13:22:37.731Z [scout] read coverage for 31 files from Vitest json-summary; lowest: demo-app/src/analytics.ts=0%, demo-app/src/cart.ts=0%, demo-app/src/coupons.ts=0%
+2026-12-22T13:22:37.735Z [writer] demo-app/src/analytics.ts: try 1/2
+2026-12-22T13:23:04.159Z [main] start pid=23236
+2026-12-22T13:23:04.164Z [main] resumed 1 interrupted file(s) from checkpoint
+2026-12-22T13:23:05.698Z [scout] read coverage for 31 files from Vitest json-summary; lowest: demo-app/src/analytics.ts=0%, demo-app/src/cart.ts=0%, demo-app/src/coupons.ts=0%
+2026-12-22T13:23:05.700Z [writer] demo-app/src/analytics.ts: try 1/2
+2026-12-22T13:24:26.511Z [writer] demo-app/src/analytics.ts: tirion status=completed exit=0
+2026-12-22T13:24:28.409Z [checker] demo-app/src/analytics.ts: PASS coverage 0% -> 100%
+2026-12-22T13:24:28.410Z [main] stopped after --limit 1
+2026-12-22T13:28:29.200Z [main] start pid=16684
+2026-12-22T13:28:30.653Z [scout] read coverage for 31 files from Vitest json-summary; lowest: demo-app/src/address-validation.ts=0%, demo-app/src/analytics.ts=0%, demo-app/src/cart.ts=0%
+2026-12-22T13:28:30.654Z [writer] demo-app/src/address-validation.ts: try 1/2
+2026-12-22T13:29:32.786Z [writer] demo-app/src/address-validation.ts: tirion status=completed exit=0
+2026-12-22T13:29:35.188Z [checker] demo-app/src/address-validation.ts: PASS coverage 0% -> 100%
+2026-12-22T13:29:35.189Z [main] stopped after --limit 1
+2026-12-22T14:14:14.134Z [writer] demo-app/src/address-validation.ts: tirion status=completed exit=0
+2026-12-22T14:14:18.973Z [checker] demo-app/src/address-validation.ts: PASS line coverage 0% -> 100%
+2026-12-22T14:15:18.275Z [writer] demo-app/src/address-validation.ts: tirion status=completed exit=0
+2026-12-22T14:15:22.930Z [checker] demo-app/src/address-validation.ts: FAIL branch coverage did not rise (100% -> 100%)
