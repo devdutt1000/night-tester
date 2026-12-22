@@ -1,6 +1,0 @@
-organization=devdutt1000
-projectKey=devdutt1000_night-tester
-serverUrl=https://sonarcloud.io
-dashboardUrl=https://sonarcloud.io/dashboard?id=devdutt1000_night-tester
-ceTaskId=AaKeMQ5heJ86GdTBwxMQ
-ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AaKeMQ5heJ86GdTBwxMQ
