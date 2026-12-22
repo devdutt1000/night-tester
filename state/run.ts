@@ -17,7 +17,11 @@ export function run(cmd: string, args: string[], timeoutMs: number, shell = proc
     child.stderr.on("data", (d) => (out += d));
     const timer = setTimeout(() => {
       timedOut = true;
-      if (process.platform === "win32" && child.pid) spawnSync("taskkill", ["/pid", String(child.pid), "/T", "/F"]);
+      if (process.platform === "win32" && child.pid) {
+        const sysRoot = process.env.SystemRoot || "C:\\Windows";
+        const taskkillPath = sysRoot + "\\System32\\taskkill.exe";
+        spawnSync(taskkillPath, ["/pid", String(child.pid), "/T", "/F"]);
+      }
       else child.kill("SIGKILL");
     }, timeoutMs);
     child.on("error", (e) => { out += String(e); });

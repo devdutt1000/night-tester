@@ -12,7 +12,7 @@ export function calculatePickZoneCoverage(items: PickListItem[]): string[] {
     const zonePrefix = item.binId.charAt(0).toUpperCase();
     zones.add(zonePrefix);
   }
-  return Array.from(zones).sort();
+  return Array.from(zones).sort((a, b) => a.localeCompare(b));
 }
 
 export function validateMultiZonePickList(items: PickListItem[]): boolean {
