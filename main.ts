@@ -14,6 +14,11 @@ const DELAY_MS = Number(process.env.DELAY_S ?? 60) * 1000; // spacing between Ti
 // round 2 writes a separate file so round 1's passing tests are never touched
 export const testPathFor = (src: string, round = 1) => `demo-app/tests/${basename(src, ".ts")}${round === 2 ? ".edge" : ""}.test.ts`;
 
+// a model quota error is not the file's fault: don't burn a try, wait and retry the same file
+const RATE_WAIT_MS = Number(process.env.RATE_WAIT_MIN ?? 15) * 60_000;
+const MAX_RATE_WAITS = 2; // per file, then the try counts, so a misread error can't stall the night
+const rateWaits = new Map<string, number>();
+
 /** One file, one try, as an Omega workflow (Writer -> Checker -> Reporter scan). Status is saved before and after. */
 export async function processFile(row: FileRow) {
   const testPath = testPathFor(row.path, row.round);
@@ -22,6 +27,14 @@ export async function processFile(row: FileRow) {
   log("main", `${row.path}: round ${row.round}, try ${tries}/${MAX_TRIES}`);
   // previous failure is the retry feedback
   const c = await runFileFlow({ src: row.path, testPath, feedback: row.error ?? "", round: row.round, before: row.cov_before });
+  const waits = rateWaits.get(row.path) ?? 0;
+  if (!c.pass && c.reason.startsWith("tirion rate limited") && waits < MAX_RATE_WAITS) {
+    rateWaits.set(row.path, waits + 1);
+    update(row.path, { status: "pending", tries: row.tries });
+    log("main", `${row.path}: model rate limited, waiting ${RATE_WAIT_MS / 60_000} min (try not counted, ${waits + 1}/${MAX_RATE_WAITS})`);
+    await new Promise((r) => setTimeout(r, RATE_WAIT_MS));
+    return;
+  }
   if (c.pass) update(row.path, { status: "done", cov_after: c.after, error: null });
   else update(row.path, { status: tries >= MAX_TRIES ? "skipped" : "pending", cov_after: c.after, error: c.reason });
 }

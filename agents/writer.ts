@@ -35,5 +35,12 @@ export async function writeTests(srcPath: string, testPath: string, feedback: st
   const status = res?.outcome?.status ?? (r.timedOut ? "timeout" : "unparsed");
   const ok = r.code === 0 && res?.exit_code === 0;
   log("writer", `${srcPath}: tirion status=${status} exit=${res?.exit_code ?? r.code}`);
-  return { ok, reason: ok ? "" : `tirion failed (status=${status}): ${String(res?.final_text ?? r.out).slice(-1000)}` };
+  // judge quota by Tirion's final verdict only: successful runs also list retried 429s in their history
+  const verdict = `${res?.exit_classification ?? ""} ${res?.outcome?.reason ?? ""}`;
+  const rateLimited = !ok && (
+    /rate|quota/i.test(verdict) ||
+    (/exhaust/i.test(verdict) && r.stdout.includes('"failure_kind":"rate_limit"')) || // retries ran out on 429s
+    (!res && /\b429\b|quota|resource.?exhausted/i.test(r.out)));
+  const head = rateLimited ? "tirion rate limited" : "tirion failed";
+  return { ok, reason: ok ? "" : `${head} (status=${status}, ${verdict.trim()}): ${String(res?.final_text ?? r.out).slice(-1000)}` };
 }
