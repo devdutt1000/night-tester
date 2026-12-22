@@ -59,6 +59,7 @@ async function callTirion(srcPath: string, promptFile: string, model: string) {
   const verdict = `${res?.exit_classification ?? ""} ${res?.outcome?.reason ?? ""}`;
   const rateLimited = !ok && (
     /rate|quota/i.test(verdict) ||
+    /RESOURCE_EXHAUSTED|exceeded your current quota/i.test(r.out) || // Google's daily free-tier quota
     (/exhaust/i.test(verdict) && /"failure_kind":"rate_limit"|"failure_http_status":503/.test(r.stdout)) || // retries ran out on 429/503
     (!res && /\b429\b|quota|resource.?exhausted/i.test(r.out)));
   const head = rateLimited ? "tirion rate limited" : "tirion failed";

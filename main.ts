@@ -1,6 +1,6 @@
 import "dotenv/config";
 import { basename } from "node:path";
-import { nextPending, resumeInterrupted, update, type FileRow } from "./state/db.js";
+import { nextPending, requeueQuotaFailures, resumeInterrupted, update, type FileRow } from "./state/db.js";
 import { log, deadlineFor } from "./state/log.js";
 import { runFileFlow, runMorning, runRound2, runScout } from "./agents/omega.js";
 
@@ -43,6 +43,8 @@ async function main() {
   log("main", `start pid=${process.pid}`);
   const resumed = resumeInterrupted();
   if (resumed) log("main", `resumed ${resumed} interrupted file(s) from checkpoint`);
+  const requeued = requeueQuotaFailures();
+  if (requeued) log("main", `re-queued ${requeued} file(s) that failed only on model quota`);
   const deadline = deadlineFor(until);
   if (until) log("main", `will wrap up at ${new Date(deadline).toString()}`);
   await runScout();

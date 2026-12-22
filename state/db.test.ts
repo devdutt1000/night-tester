@@ -26,4 +26,15 @@ describe("checkpoint db", () => {
     const c = allFiles().find((f) => f.path === "c.ts")!;
     expect([c.status, c.round, c.tries, c.cov_before]).toEqual(["pending", 2, 0, 40]);
   });
+
+  it("re-queues files that failed only on model quota", async () => {
+    const { enqueue, update, requeueQuotaFailures, allFiles } = await import("./db.js");
+    enqueue("q.ts", 0);
+    enqueue("r.ts", 0);
+    update("q.ts", { status: "skipped", tries: 2, error: "tirion failed (status=failed, failure failed): ..." });
+    update("r.ts", { status: "skipped", tries: 2, error: "tests failed: expected 1" });
+    expect(requeueQuotaFailures()).toBe(1);
+    const q = allFiles().find((f) => f.path === "q.ts")!;
+    expect([q.status, q.tries]).toEqual(["pending", 0]);
+  });
 });

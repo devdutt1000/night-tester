@@ -57,6 +57,12 @@ export function resumeInterrupted(): number {
   return db.prepare("UPDATE files SET status='pending', tries=MAX(tries-1,0), updated_at=datetime('now') WHERE status IN ('writing','checking')").run().changes;
 }
 
+/** Files that failed only because the model quota ran out (Writer died with no file) go back in the queue. */
+export function requeueQuotaFailures(): number {
+  return db.prepare(`UPDATE files SET status='pending', tries=0, error=NULL, updated_at=datetime('now')
+    WHERE status IN ('pending','skipped') AND (error LIKE 'tirion failed (status=failed, failure failed)%' OR error LIKE '%RESOURCE_EXHAUSTED%')`).run().changes;
+}
+
 export function nextPending(): FileRow | undefined {
   return db.prepare("SELECT * FROM files WHERE status='pending' ORDER BY cov_before ASC, path ASC LIMIT 1").get() as FileRow | undefined;
 }
