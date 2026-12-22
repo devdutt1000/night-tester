@@ -62,11 +62,13 @@ export async function openPullRequest(reportFile: string) {
   }
   for (const args of [
     ["checkout", "-B", branch],
-    ["add", "demo-app/tests", reportFile],
+    ["add", "demo-app/tests", "runs", reportFile],
     ["commit", "-m", "test: unit tests written overnight by Night Tester"],
     ["push", "-u", "origin", branch, "--force"],
   ]) {
-    const r = await run("git", args, 5 * 60_000);
+    // token as an auth header for this call only: unattended push needs no stored git login
+    const auth = Buffer.from(`x-access-token:${process.env.GITHUB_TOKEN}`).toString("base64");
+    const r = await run("git", ["-c", `http.extraHeader=Authorization: Basic ${auth}`, ...args], 5 * 60_000, false);
     if (r.code !== 0) { log("reporter", `git ${args[0]} failed: ${r.out.slice(-300)}`); return; }
   }
   const res = await fetch(`https://api.github.com/repos/${repo}/pulls`, {
