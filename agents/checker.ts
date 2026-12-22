@@ -3,7 +3,7 @@ import { log } from "../state/log.js";
 import { run } from "../state/run.js";
 import { fullCoverage } from "./coverage.js";
 
-export interface CheckResult { pass: boolean; after: number | null; reason: string }
+export type CheckResult = { pass: boolean; after: number | null; reason: string }; // type alias: Omega tools must return JSON-shaped values
 
 /**
  * Typechecks, then runs the WHOLE suite with coverage, so one run proves: the new tests pass,

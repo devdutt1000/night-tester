@@ -31,6 +31,7 @@ db.exec(`
     updated_at TEXT NOT NULL DEFAULT (datetime('now'))
   );
   CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+  CREATE TABLE IF NOT EXISTS omega_checkpoints (path TEXT PRIMARY KEY, body TEXT NOT NULL);
 `);
 try { db.exec("ALTER TABLE files ADD COLUMN round INTEGER NOT NULL DEFAULT 1"); } catch { /* already there */ }
 
@@ -70,3 +71,12 @@ export const allFiles = () => db.prepare("SELECT * FROM files ORDER BY path").al
 
 export const getMeta = (key: string) => (db.prepare("SELECT value FROM meta WHERE key=?").get(key) as { value: string } | undefined)?.value;
 export const setMeta = (key: string, value: string) => db.prepare("INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)").run(key, value);
+
+/** Omega workflow checkpoint per file: written after every superstep, removed when the file's workflow ends. */
+export const saveCheckpoint = (path: string, checkpoint: unknown) =>
+  db.prepare("INSERT OR REPLACE INTO omega_checkpoints (path, body) VALUES (?, ?)").run(path, JSON.stringify(checkpoint));
+export const loadCheckpoint = (path: string): any => {
+  const row = db.prepare("SELECT body FROM omega_checkpoints WHERE path=?").get(path) as { body: string } | undefined;
+  return row ? JSON.parse(row.body) : undefined;
+};
+export const clearCheckpoint = (path: string) => db.prepare("DELETE FROM omega_checkpoints WHERE path=?").run(path);

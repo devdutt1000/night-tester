@@ -24,3 +24,16 @@
 2026-12-22T14:14:18.973Z [checker] demo-app/src/address-validation.ts: PASS line coverage 0% -> 100%
 2026-12-22T14:15:18.275Z [writer] demo-app/src/address-validation.ts: tirion status=completed exit=0
 2026-12-22T14:15:22.930Z [checker] demo-app/src/address-validation.ts: FAIL branch coverage did not rise (100% -> 100%)
+2026-12-22T14:36:15.951Z [main] start pid=17772
+2026-12-22T14:36:16.522Z [scout] read coverage for 205 files from SonarQube; lowest: demo-app/src/address-validation.ts=0%, demo-app/src/analytics.ts=0%, demo-app/src/billing-addons-calc.ts=0%
+2026-12-22T14:36:16.529Z [writer] demo-app/src/address-validation.ts: round 1, try 1/2
+2026-12-22T14:36:55.090Z [writer] demo-app/src/address-validation.ts: tirion status=completed exit=0
+2026-12-22T14:37:01.504Z [main] start pid=24492
+2026-12-22T14:37:01.505Z [main] resumed 1 interrupted file(s) from checkpoint
+2026-12-22T14:37:05.331Z [scout] read coverage for 205 files from SonarQube; lowest: demo-app/src/address-validation.ts=0%, demo-app/src/analytics.ts=0%, demo-app/src/billing-addons-calc.ts=0%
+2026-12-22T14:37:05.337Z [writer] demo-app/src/address-validation.ts: round 1, try 1/2
+2026-12-22T14:37:05.338Z [omega] demo-app/src/address-validation.ts: resuming workflow after [input, write]
+2026-12-22T14:37:08.877Z [checker] demo-app/src/address-validation.ts: PASS line coverage 0% -> 100%
+2026-12-22T14:37:08.879Z [reporter] starting SonarQube scan
+2026-12-22T14:39:03.781Z [reporter] SonarQube scan OK
+2026-12-22T14:39:03.823Z [main] stopped after --limit 1
