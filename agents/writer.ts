@@ -4,6 +4,10 @@ import { log } from "../state/log.js";
 import { run } from "../state/run.js";
 
 const TIMEOUT_S = 300;
+const MAX_REQUESTS = Number(process.env.TIRION_MAX_REQUESTS ?? 30); // caps model calls per file
+// models that answered on the free Gemini key (probed 22 Dec 2026)
+const MODELS = (process.env.TIRION_MODELS ?? "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.5-flash").split(",").map((m) => m.trim()).filter(Boolean);
+let modelIdx = 0;
 
 /** Ask Tirion (headless) to write a Vitest file for one source file. */
 export async function writeTests(srcPath: string, testPath: string, feedback: string | null, round = 1) {
@@ -24,9 +28,23 @@ export async function writeTests(srcPath: string, testPath: string, feedback: st
   writeFileSync(promptFile, prompt);
   mkdirSync(dirname(testPath), { recursive: true });
 
+  // free-tier quotas are per model: on a rate limit, the same file goes to the next model at once
+  let out = { ok: false, reason: "" };
+  for (let i = 0; i < MODELS.length; i++) {
+    out = await callTirion(srcPath, promptFile, MODELS[modelIdx]);
+    if (!out.reason.startsWith("tirion rate limited")) break;
+    const next = MODELS[(modelIdx + 1) % MODELS.length];
+    log("writer", `${MODELS[modelIdx]} rate limited, switching to ${next}`);
+    modelIdx = (modelIdx + 1) % MODELS.length;
+  }
+  return out;
+}
+
+async function callTirion(srcPath: string, promptFile: string, model: string) {
   const r = await run(
     "tirion",
-    ["--mode", "build", "--access", "workspace", "--format", "result-json", "--timeout", String(TIMEOUT_S), "--prompt", `@${promptFile}`],
+    ["--mode", "build", "--access", "workspace", "--build-base-model", model, "--max-model-requests", String(MAX_REQUESTS),
+      "--format", "result-json", "--timeout", String(TIMEOUT_S), "--prompt", `@${promptFile}`],
     (TIMEOUT_S + 60) * 1000,
     false,
   );
@@ -34,7 +52,7 @@ export async function writeTests(srcPath: string, testPath: string, feedback: st
   try { res = JSON.parse(r.stdout); } catch { res = null; } // stdout is only the result JSON; progress goes to stderr
   const status = res?.outcome?.status ?? (r.timedOut ? "timeout" : "unparsed");
   const ok = r.code === 0 && res?.exit_code === 0;
-  log("writer", `${srcPath}: tirion status=${status} exit=${res?.exit_code ?? r.code}`);
+  log("writer", `${srcPath}: tirion (${model}) status=${status} exit=${res?.exit_code ?? r.code}`);
   // judge quota by Tirion's final verdict only: successful runs also list retried 429s in their history
   const verdict = `${res?.exit_classification ?? ""} ${res?.outcome?.reason ?? ""}`;
   const rateLimited = !ok && (
