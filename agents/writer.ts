@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { basename, dirname } from "node:path";
 import { log } from "../state/log.js";
 import { run } from "../state/run.js";
@@ -32,6 +32,8 @@ export async function writeTests(srcPath: string, testPath: string, feedback: st
   let out = { ok: false, reason: "" };
   for (let i = 0; i < MODELS.length; i++) {
     out = await callTirion(srcPath, promptFile, MODELS[modelIdx]);
+    // a written file goes to Checker even if Tirion ended "incomplete": Checker is the judge
+    if (existsSync(testPath)) return { ok: true, reason: "" };
     if (!out.reason.startsWith("tirion rate limited")) break;
     const next = MODELS[(modelIdx + 1) % MODELS.length];
     log("writer", `${MODELS[modelIdx]} rate limited, switching to ${next}`);
@@ -57,7 +59,7 @@ async function callTirion(srcPath: string, promptFile: string, model: string) {
   const verdict = `${res?.exit_classification ?? ""} ${res?.outcome?.reason ?? ""}`;
   const rateLimited = !ok && (
     /rate|quota/i.test(verdict) ||
-    (/exhaust/i.test(verdict) && r.stdout.includes('"failure_kind":"rate_limit"')) || // retries ran out on 429s
+    (/exhaust/i.test(verdict) && /"failure_kind":"rate_limit"|"failure_http_status":503/.test(r.stdout)) || // retries ran out on 429/503
     (!res && /\b429\b|quota|resource.?exhausted/i.test(r.out)));
   const head = rateLimited ? "tirion rate limited" : "tirion failed";
   return { ok, reason: ok ? "" : `${head} (status=${status}, ${verdict.trim()}): ${String(res?.final_text ?? r.out).slice(-1000)}` };
