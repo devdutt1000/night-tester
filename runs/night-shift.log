@@ -175,3 +175,471 @@
 2026-12-22T16:57:09.808Z [writer] demo-app/src/billing-invoices-calc.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
 2026-12-22T16:57:15.801Z [checker] demo-app/src/billing-invoices-calc.ts: PASS line coverage 0% -> 100%
 2026-12-22T16:58:15.821Z [main] demo-app/src/billing-invoices-lifecycle.ts: round 1, try 1/2
+2026-12-22T17:01:27.592Z [writer] demo-app/src/billing-invoices-lifecycle.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:01:35.614Z [checker] demo-app/src/billing-invoices-lifecycle.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:02:35.635Z [main] demo-app/src/billing-invoices-status.ts: round 1, try 1/2
+2026-12-22T17:04:54.920Z [writer] demo-app/src/billing-invoices-status.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:05:02.305Z [checker] demo-app/src/billing-invoices-status.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:06:02.313Z [main] demo-app/src/billing-metering-calc.ts: round 1, try 1/2
+2026-12-22T17:07:25.865Z [writer] demo-app/src/billing-metering-calc.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:07:32.956Z [checker] demo-app/src/billing-metering-calc.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:08:32.970Z [main] demo-app/src/billing-metering-record.ts: round 1, try 1/2
+2026-12-22T17:11:03.810Z [writer] demo-app/src/billing-metering-record.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:11:07.802Z [checker] demo-app/src/billing-metering-record.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:12:07.809Z [main] demo-app/src/billing-metering-tiers.ts: round 1, try 1/2
+2026-12-22T17:13:16.293Z [writer] demo-app/src/billing-metering-tiers.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:13:20.222Z [checker] demo-app/src/billing-metering-tiers.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:14:20.242Z [main] demo-app/src/billing-metering-window.ts: round 1, try 1/2
+2026-12-22T17:15:31.171Z [writer] demo-app/src/billing-metering-window.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:15:35.294Z [checker] demo-app/src/billing-metering-window.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:16:35.312Z [main] demo-app/src/billing-plans-compare.ts: round 1, try 1/2
+2026-12-22T17:18:10.617Z [writer] demo-app/src/billing-plans-compare.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:18:14.829Z [checker] demo-app/src/billing-plans-compare.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:19:14.845Z [main] demo-app/src/billing-plans-filter.ts: round 1, try 1/2
+2026-12-22T17:20:28.631Z [writer] demo-app/src/billing-plans-filter.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:20:32.779Z [checker] demo-app/src/billing-plans-filter.ts: PASS line coverage 0% -> 95.65%
+2026-12-22T17:21:32.790Z [main] demo-app/src/billing-plans-interval.ts: round 1, try 1/2
+2026-12-22T17:22:29.637Z [writer] demo-app/src/billing-plans-interval.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:22:34.146Z [checker] demo-app/src/billing-plans-interval.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:23:34.160Z [main] demo-app/src/billing-plans-metadata.ts: round 1, try 1/2
+2026-12-22T17:24:50.189Z [writer] demo-app/src/billing-plans-metadata.ts: tirion (gemini-3.1-flash-lite) status=completed exit=0
+2026-12-22T17:24:54.807Z [checker] demo-app/src/billing-plans-metadata.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:24:54.809Z [reporter] starting SonarQube scan
+2026-12-22T17:25:41.839Z [reporter] SonarQube scan OK
+2026-12-22T17:26:41.859Z [main] demo-app/src/billing-plans-validate.ts: round 1, try 1/2
+2026-12-22T17:27:22.334Z [writer] demo-app/src/billing-plans-validate.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:27:26.533Z [checker] demo-app/src/billing-plans-validate.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:28:26.552Z [main] demo-app/src/billing-proration-adjust.ts: round 1, try 1/2
+2026-12-22T17:29:11.355Z [writer] demo-app/src/billing-proration-adjust.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:29:15.728Z [checker] demo-app/src/billing-proration-adjust.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:30:15.735Z [main] demo-app/src/billing-proration-calc.ts: round 1, try 1/2
+2026-12-22T17:31:09.051Z [writer] demo-app/src/billing-proration-calc.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:31:13.426Z [checker] demo-app/src/billing-proration-calc.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:32:13.433Z [main] demo-app/src/billing-proration-days.ts: round 1, try 1/2
+2026-12-22T17:32:57.852Z [writer] demo-app/src/billing-proration-days.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:33:02.336Z [checker] demo-app/src/billing-proration-days.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:34:02.348Z [main] demo-app/src/billing-proration-downgrade.ts: round 1, try 1/2
+2026-12-22T17:36:00.488Z [writer] demo-app/src/billing-proration-downgrade.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:36:04.921Z [checker] demo-app/src/billing-proration-downgrade.ts: FAIL tests failed:
+2026-12-22T17:37:04.938Z [main] demo-app/src/billing-proration-downgrade.ts: round 1, try 2/2
+2026-12-22T17:39:21.486Z [writer] demo-app/src/billing-proration-downgrade.ts: tirion (gemini-3.1-flash-lite) status=completed exit=0
+2026-12-22T17:39:25.911Z [checker] demo-app/src/billing-proration-downgrade.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:40:25.925Z [main] demo-app/src/billing-proration-hours.ts: round 1, try 1/2
+2026-12-22T17:41:37.975Z [writer] demo-app/src/billing-proration-hours.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:41:42.531Z [checker] demo-app/src/billing-proration-hours.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:42:42.550Z [main] demo-app/src/billing-proration-preview.ts: round 1, try 1/2
+2026-12-22T17:43:25.790Z [writer] demo-app/src/billing-proration-preview.ts: tirion (gemini-3.1-flash-lite) status=incomplete exit=1
+2026-12-22T17:43:30.524Z [checker] demo-app/src/billing-proration-preview.ts: PASS line coverage 0% -> 100%
+2026-12-22T17:44:30.533Z [main] demo-app/src/billing-proration-refund.ts: round 1, try 1/2
+2026-12-22T17:44:36.587Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T17:44:36.588Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T17:49:41.312Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.5-flash) status=cancelled exit=143
+2026-12-22T17:50:41.327Z [main] demo-app/src/billing-proration-refund.ts: round 1, try 2/2
+2026-12-22T17:54:27.283Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T17:54:27.284Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T17:54:31.760Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T17:54:31.761Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T17:54:39.217Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T17:54:39.217Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T17:54:39.226Z [main] demo-app/src/billing-proration-refund.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-22T18:10:39.268Z [main] demo-app/src/billing-proration-refund.ts: round 1, try 2/2
+2026-12-22T18:10:47.312Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T18:10:47.312Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T18:10:55.935Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T18:10:55.935Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T18:11:00.596Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T18:11:00.596Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T18:11:00.606Z [main] demo-app/src/billing-proration-refund.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-22T18:27:00.627Z [main] demo-app/src/billing-proration-refund.ts: round 1, try 2/2
+2026-12-22T18:27:06.590Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T18:27:06.591Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T18:27:11.251Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T18:27:11.251Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T18:27:15.782Z [writer] demo-app/src/billing-proration-refund.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T18:27:15.782Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T18:28:15.813Z [main] demo-app/src/billing-refunds-calc.ts: round 1, try 1/2
+2026-12-22T18:28:20.952Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T18:28:20.952Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T18:28:25.513Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T18:28:25.513Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T18:28:29.829Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T18:28:29.830Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T18:28:29.837Z [main] demo-app/src/billing-refunds-calc.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-22T18:44:29.861Z [main] demo-app/src/billing-refunds-calc.ts: round 1, try 1/2
+2026-12-22T18:44:34.780Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T18:44:34.780Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T18:44:39.048Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T18:44:39.048Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T18:44:43.447Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T18:44:43.448Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T18:44:43.455Z [main] demo-app/src/billing-refunds-calc.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-22T19:00:43.480Z [main] demo-app/src/billing-refunds-calc.ts: round 1, try 1/2
+2026-12-22T19:00:47.824Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T19:00:47.825Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T19:00:53.624Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T19:00:53.624Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T19:00:57.992Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T19:00:57.993Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T19:01:58.018Z [main] demo-app/src/billing-refunds-calc.ts: round 1, try 2/2
+2026-12-22T19:02:02.336Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T19:02:02.337Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T19:02:07.424Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T19:02:07.424Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T19:02:14.516Z [writer] demo-app/src/billing-refunds-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T19:02:14.517Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T19:03:14.533Z [main] demo-app/src/billing-schedules-calc.ts: round 1, try 1/2
+2026-12-22T19:03:18.825Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T19:03:18.826Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T19:03:23.199Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T19:03:23.200Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T19:03:27.934Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T19:03:27.935Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T19:03:27.941Z [main] demo-app/src/billing-schedules-calc.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-22T19:19:27.973Z [main] demo-app/src/billing-schedules-calc.ts: round 1, try 1/2
+2026-12-22T19:19:37.100Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T19:19:37.101Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T19:19:43.197Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T19:19:43.198Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T19:19:48.729Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T19:19:48.730Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T19:19:48.749Z [main] demo-app/src/billing-schedules-calc.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-22T19:35:48.785Z [main] demo-app/src/billing-schedules-calc.ts: round 1, try 1/2
+2026-12-22T19:35:55.214Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T19:35:55.215Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T19:36:01.006Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T19:36:01.007Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T19:36:07.083Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T19:36:07.084Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T19:36:07.091Z [reporter] starting SonarQube scan
+2026-12-22T19:37:18.536Z [reporter] SonarQube scan OK
+2026-12-22T19:38:18.546Z [main] demo-app/src/billing-schedules-calc.ts: round 1, try 2/2
+2026-12-22T19:38:26.229Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T19:38:26.230Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T19:38:32.269Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T19:38:32.270Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T19:38:38.318Z [writer] demo-app/src/billing-schedules-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T19:38:38.319Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T19:39:38.348Z [main] demo-app/src/billing-schedules-dates.ts: round 1, try 1/2
+2026-12-22T19:39:44.043Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T19:39:44.044Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T19:39:49.515Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T19:39:49.516Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T19:39:55.776Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T19:39:55.777Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T19:39:55.787Z [main] demo-app/src/billing-schedules-dates.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-22T19:55:55.813Z [main] demo-app/src/billing-schedules-dates.ts: round 1, try 1/2
+2026-12-22T19:56:02.432Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T19:56:02.434Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T19:56:07.293Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T19:56:07.293Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T19:56:12.102Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T19:56:12.103Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T19:56:12.108Z [main] demo-app/src/billing-schedules-dates.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-22T20:12:12.124Z [main] demo-app/src/billing-schedules-dates.ts: round 1, try 1/2
+2026-12-22T20:12:17.022Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T20:12:17.023Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T20:12:22.242Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T20:12:22.245Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T20:12:27.282Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T20:12:27.282Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T20:13:27.294Z [main] demo-app/src/billing-schedules-dates.ts: round 1, try 2/2
+2026-12-22T20:13:32.917Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T20:13:32.917Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T20:13:37.764Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T20:13:37.765Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T20:13:43.100Z [writer] demo-app/src/billing-schedules-dates.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T20:13:43.100Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T20:14:43.126Z [main] demo-app/src/billing-schedules-installments.ts: round 1, try 1/2
+2026-12-22T20:14:48.234Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T20:14:48.235Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T20:14:52.783Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T20:14:52.784Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T20:14:58.179Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T20:14:58.179Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T20:14:58.184Z [main] demo-app/src/billing-schedules-installments.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-22T20:30:58.213Z [main] demo-app/src/billing-schedules-installments.ts: round 1, try 1/2
+2026-12-22T20:31:03.149Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T20:31:03.149Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T20:31:07.779Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T20:31:07.779Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T20:31:12.417Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T20:31:12.418Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T20:31:12.425Z [main] demo-app/src/billing-schedules-installments.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-22T20:47:12.447Z [main] demo-app/src/billing-schedules-installments.ts: round 1, try 1/2
+2026-12-22T20:47:17.168Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T20:47:17.169Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T20:47:21.654Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T20:47:21.654Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T20:47:26.506Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T20:47:26.506Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T20:48:26.533Z [main] demo-app/src/billing-schedules-installments.ts: round 1, try 2/2
+2026-12-22T20:48:31.028Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T20:48:31.029Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T20:48:35.543Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T20:48:35.543Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T20:48:40.805Z [writer] demo-app/src/billing-schedules-installments.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T20:48:40.805Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T20:49:40.827Z [main] demo-app/src/billing-schedules-preview.ts: round 1, try 1/2
+2026-12-22T20:49:45.591Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T20:49:45.591Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T20:49:50.571Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T20:49:50.572Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T20:49:55.321Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T20:49:55.321Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T20:49:55.325Z [main] demo-app/src/billing-schedules-preview.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-22T21:05:55.356Z [main] demo-app/src/billing-schedules-preview.ts: round 1, try 1/2
+2026-12-22T21:05:59.855Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T21:05:59.856Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T21:06:04.463Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T21:06:04.464Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T21:06:08.703Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T21:06:08.703Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T21:06:08.710Z [main] demo-app/src/billing-schedules-preview.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-22T21:22:08.727Z [main] demo-app/src/billing-schedules-preview.ts: round 1, try 1/2
+2026-12-22T21:22:13.235Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T21:22:13.236Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T21:22:17.759Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T21:22:17.760Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T21:22:22.142Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T21:22:22.143Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T21:23:22.156Z [main] demo-app/src/billing-schedules-preview.ts: round 1, try 2/2
+2026-12-22T21:23:26.625Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T21:23:26.626Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T21:23:30.969Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T21:23:30.969Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T21:23:35.224Z [writer] demo-app/src/billing-schedules-preview.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T21:23:35.224Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T21:24:35.242Z [main] demo-app/src/billing-schedules-status.ts: round 1, try 1/2
+2026-12-22T21:24:39.451Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T21:24:39.451Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T21:24:43.647Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T21:24:43.647Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T21:24:48.086Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T21:24:48.086Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T21:24:48.092Z [main] demo-app/src/billing-schedules-status.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-22T21:40:48.099Z [main] demo-app/src/billing-schedules-status.ts: round 1, try 1/2
+2026-12-22T21:40:52.449Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T21:40:52.450Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T21:40:56.733Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T21:40:56.733Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T21:41:01.764Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T21:41:01.764Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T21:41:01.767Z [reporter] starting SonarQube scan
+2026-12-22T21:41:58.066Z [reporter] SonarQube scan OK
+2026-12-22T21:41:58.070Z [main] demo-app/src/billing-schedules-status.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-22T21:57:58.076Z [main] demo-app/src/billing-schedules-status.ts: round 1, try 1/2
+2026-12-22T21:58:03.074Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T21:58:03.075Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T21:58:07.655Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T21:58:07.656Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T21:58:12.488Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T21:58:12.488Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T21:59:12.499Z [main] demo-app/src/billing-schedules-status.ts: round 1, try 2/2
+2026-12-22T21:59:17.165Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T21:59:17.166Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T21:59:21.994Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T21:59:21.995Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T21:59:26.859Z [writer] demo-app/src/billing-schedules-status.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T21:59:26.859Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T22:00:26.935Z [main] demo-app/src/billing-split-calc.ts: round 1, try 1/2
+2026-12-22T22:00:31.887Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T22:00:31.887Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T22:00:36.209Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T22:00:36.209Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T22:00:40.820Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T22:00:40.820Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T22:00:40.825Z [main] demo-app/src/billing-split-calc.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-22T22:16:40.848Z [main] demo-app/src/billing-split-calc.ts: round 1, try 1/2
+2026-12-22T22:16:45.490Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T22:16:45.490Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T22:16:49.854Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T22:16:49.854Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T22:16:54.852Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T22:16:54.852Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T22:16:54.856Z [main] demo-app/src/billing-split-calc.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-22T22:32:54.869Z [main] demo-app/src/billing-split-calc.ts: round 1, try 1/2
+2026-12-22T22:32:59.552Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T22:32:59.553Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T22:33:04.459Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T22:33:04.460Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T22:33:08.821Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T22:33:08.821Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T22:34:08.833Z [main] demo-app/src/billing-split-calc.ts: round 1, try 2/2
+2026-12-22T22:34:14.479Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T22:34:14.479Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T22:34:19.197Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T22:34:19.197Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T22:34:23.510Z [writer] demo-app/src/billing-split-calc.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T22:34:23.510Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T22:35:23.525Z [main] demo-app/src/billing-statement-utils.ts: round 1, try 1/2
+2026-12-22T22:35:32.295Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T22:35:32.296Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T22:35:37.141Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T22:35:37.141Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T22:35:41.428Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T22:35:41.429Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T22:35:41.433Z [main] demo-app/src/billing-statement-utils.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-22T22:51:41.458Z [main] demo-app/src/billing-statement-utils.ts: round 1, try 1/2
+2026-12-22T22:51:46.538Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T22:51:46.539Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T22:51:51.999Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T22:51:52.000Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T22:51:56.610Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T22:51:56.611Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T22:51:56.616Z [main] demo-app/src/billing-statement-utils.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-22T23:07:56.629Z [main] demo-app/src/billing-statement-utils.ts: round 1, try 1/2
+2026-12-22T23:08:01.413Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T23:08:01.413Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T23:08:06.598Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T23:08:06.598Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T23:08:11.565Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T23:08:11.566Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T23:09:11.576Z [main] demo-app/src/billing-statement-utils.ts: round 1, try 2/2
+2026-12-22T23:09:16.706Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T23:09:16.707Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T23:09:21.342Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T23:09:21.342Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T23:09:26.333Z [writer] demo-app/src/billing-statement-utils.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T23:09:26.333Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T23:10:26.340Z [main] demo-app/src/billing-tax-jurisdiction.ts: round 1, try 1/2
+2026-12-22T23:10:30.914Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T23:10:30.915Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T23:10:35.527Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T23:10:35.528Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T23:10:39.847Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T23:10:39.848Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T23:10:39.852Z [main] demo-app/src/billing-tax-jurisdiction.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-22T23:26:39.867Z [main] demo-app/src/billing-tax-jurisdiction.ts: round 1, try 1/2
+2026-12-22T23:26:44.566Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T23:26:44.566Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T23:26:49.653Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T23:26:49.653Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T23:26:54.344Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T23:26:54.344Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T23:26:54.349Z [main] demo-app/src/billing-tax-jurisdiction.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-22T23:42:54.354Z [main] demo-app/src/billing-tax-jurisdiction.ts: round 1, try 1/2
+2026-12-22T23:42:59.466Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T23:42:59.466Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T23:43:04.430Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T23:43:04.431Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T23:43:09.371Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T23:43:09.371Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T23:43:09.373Z [reporter] starting SonarQube scan
+2026-12-22T23:43:50.636Z [reporter] SonarQube scan OK
+2026-12-22T23:44:50.654Z [main] demo-app/src/billing-tax-jurisdiction.ts: round 1, try 2/2
+2026-12-22T23:44:55.850Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T23:44:55.850Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T23:45:00.725Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T23:45:00.726Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T23:45:05.333Z [writer] demo-app/src/billing-tax-jurisdiction.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T23:45:05.334Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T23:46:05.350Z [main] demo-app/src/billing-trials-lifecycle.ts: round 1, try 1/2
+2026-12-22T23:46:10.459Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-22T23:46:10.459Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-22T23:46:15.551Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-22T23:46:15.552Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-22T23:46:20.119Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-22T23:46:20.119Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-22T23:46:20.122Z [main] demo-app/src/billing-trials-lifecycle.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-23T00:02:20.129Z [main] demo-app/src/billing-trials-lifecycle.ts: round 1, try 1/2
+2026-12-23T00:02:25.306Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T00:02:25.306Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T00:02:30.277Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T00:02:30.277Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T00:02:34.971Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T00:02:34.971Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T00:02:34.980Z [main] demo-app/src/billing-trials-lifecycle.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-23T00:18:35.001Z [main] demo-app/src/billing-trials-lifecycle.ts: round 1, try 1/2
+2026-12-23T00:18:41.308Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T00:18:41.309Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T00:18:46.119Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T00:18:46.120Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T00:18:50.926Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T00:18:50.926Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T00:19:50.939Z [main] demo-app/src/billing-trials-lifecycle.ts: round 1, try 2/2
+2026-12-23T00:19:55.995Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T00:19:55.996Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T00:20:01.106Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T00:20:01.106Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T00:20:05.821Z [writer] demo-app/src/billing-trials-lifecycle.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T00:20:05.822Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T00:21:05.846Z [main] demo-app/src/billing-types.ts: round 1, try 1/2
+2026-12-23T00:21:10.525Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T00:21:10.526Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T00:21:15.174Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T00:21:15.174Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T00:21:19.930Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T00:21:19.930Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T00:21:19.935Z [main] demo-app/src/billing-types.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-23T00:37:19.948Z [main] demo-app/src/billing-types.ts: round 1, try 1/2
+2026-12-23T00:37:25.652Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T00:37:25.652Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T00:37:30.579Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T00:37:30.579Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T00:37:34.943Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T00:37:34.944Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T00:37:34.949Z [main] demo-app/src/billing-types.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-23T00:53:34.958Z [main] demo-app/src/billing-types.ts: round 1, try 1/2
+2026-12-23T00:53:41.074Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T00:53:41.074Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T00:53:45.826Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T00:53:45.826Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T00:53:50.477Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T00:53:50.477Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T00:54:50.495Z [main] demo-app/src/billing-types.ts: round 1, try 2/2
+2026-12-23T00:54:55.293Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T00:54:55.294Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T00:55:00.149Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T00:55:00.150Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T00:55:04.826Z [writer] demo-app/src/billing-types.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T00:55:04.827Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T00:56:04.838Z [main] demo-app/src/billing-upgrades-credit.ts: round 1, try 1/2
+2026-12-23T00:56:09.178Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T00:56:09.178Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T00:56:13.809Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T00:56:13.810Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T00:56:18.112Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T00:56:18.112Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T00:56:18.118Z [main] demo-app/src/billing-upgrades-credit.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-23T01:12:18.134Z [main] demo-app/src/billing-upgrades-credit.ts: round 1, try 1/2
+2026-12-23T01:12:24.618Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T01:12:24.619Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T01:12:29.577Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T01:12:29.577Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T01:12:34.305Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T01:12:34.305Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T01:12:34.310Z [main] demo-app/src/billing-upgrades-credit.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-23T01:28:34.324Z [main] demo-app/src/billing-upgrades-credit.ts: round 1, try 1/2
+2026-12-23T01:28:40.520Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T01:28:40.520Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T01:28:45.446Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T01:28:45.446Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T01:28:50.406Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T01:28:50.406Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T01:29:50.425Z [main] demo-app/src/billing-upgrades-credit.ts: round 1, try 2/2
+2026-12-23T01:29:55.088Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T01:29:55.088Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T01:29:59.919Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T01:29:59.919Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T01:30:04.880Z [writer] demo-app/src/billing-upgrades-credit.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T01:30:04.881Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T01:31:04.900Z [main] demo-app/src/billing-upgrades-downgrade.ts: round 1, try 1/2
+2026-12-23T01:31:09.635Z [writer] demo-app/src/billing-upgrades-downgrade.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T01:31:09.635Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T01:31:14.743Z [writer] demo-app/src/billing-upgrades-downgrade.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T01:31:14.743Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T01:31:19.361Z [writer] demo-app/src/billing-upgrades-downgrade.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T01:31:19.362Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T01:31:19.367Z [main] demo-app/src/billing-upgrades-downgrade.ts: model rate limited, waiting 15 min (try not counted, 1/2)
+2026-12-23T01:47:19.384Z [main] demo-app/src/billing-upgrades-downgrade.ts: round 1, try 1/2
+2026-12-23T01:47:24.181Z [writer] demo-app/src/billing-upgrades-downgrade.ts: tirion (gemini-3.5-flash) status=failed exit=1
+2026-12-23T01:47:24.181Z [writer] gemini-3.5-flash rate limited, switching to gemini-3.5-flash-lite
+2026-12-23T01:47:28.601Z [writer] demo-app/src/billing-upgrades-downgrade.ts: tirion (gemini-3.5-flash-lite) status=failed exit=1
+2026-12-23T01:47:28.601Z [writer] gemini-3.5-flash-lite rate limited, switching to gemini-3.1-flash-lite
+2026-12-23T01:47:33.800Z [writer] demo-app/src/billing-upgrades-downgrade.ts: tirion (gemini-3.1-flash-lite) status=failed exit=1
+2026-12-23T01:47:33.801Z [writer] gemini-3.1-flash-lite rate limited, switching to gemini-3.5-flash
+2026-12-23T01:47:33.804Z [reporter] starting SonarQube scan
+2026-12-23T01:48:25.571Z [reporter] SonarQube scan OK
+2026-12-23T01:48:25.575Z [main] demo-app/src/billing-upgrades-downgrade.ts: model rate limited, waiting 15 min (try not counted, 2/2)
+2026-12-23T02:04:25.596Z [main] reached --until 07:30, writing report with files still pending
+2026-12-23T02:04:25.606Z [reporter] wrote reports/morning-2026-12-23.md
