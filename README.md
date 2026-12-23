@@ -56,10 +56,10 @@ Run logs are written to `runs/night-shift.log` with timestamps.
 What actually happened during the hackathon:
 - **Overnight run:** 2026-12-22 16:43 UTC to 2026-12-23 02:04 UTC (9 h 21 min), unattended. It stopped itself at `--until 07:30` IST, wrote `reports/morning-2026-12-23.md` and opened PR #1.
 - **Pull-the-plug:** the run was stopped mid-file with Ctrl+C and restarted. The log shows `resumed 1 interrupted file(s) from checkpoint` and `[omega] resuming workflow after [input]`, and the try was not counted.
-- **Day run (after the quota reset):** more files, then the same morning workflow updated PR #1, which was merged.
-- **Result:** tests for 96 of 205 demo-app files, all passing. Line coverage on `main` went from about 11% to 46.8%.
+- **Day run:** after the Gemini quota reset the agents continued, and PR #1 (96 files) was merged. When the free Gemini quota ran out again, the remaining files were run through Tirion with `claude-haiku-5-5` as the model (`TIRION_MODELS`), and PR #2 was merged.
+- **Result:** tests for 204 of 205 demo-app files, all passing (one file was skipped after 2 failed tries). Coverage on `main` went from about 11% to **96.2%**, and the SonarQube quality gate on `main` **passes**. The gate was never changed or weakened.
 
-**Known limit, stated honestly:** the agents use Gemini through Tirion on the free tier. Its daily quota covers only part of the 205 files, so the agents spent much of the night waiting on quota (you can see the model rotation and 15-minute waits in the log). Because of this, the SonarQube quality gate on `main` currently fails on one condition, **coverage on new code (46.8%, gate needs 80%)**. Reliability, security, maintainability, duplication and hotspots all pass. We did not change or weaken the gate. More runs on later days would keep raising coverage.
+**Known limit:** the free Gemini tier's daily quota covers only part of the files, so the agents spent much of the first night waiting on quota (you can see the model rotation and 15-minute waits in the log).
 
 ## 6. Tools used
 - **Tirion**: Built the demo app, writes all tests at runtime, and generated the first version of this README.
@@ -67,9 +67,9 @@ What actually happened during the hackathon:
 - **Vitest**
 - **better-sqlite3**
 - **Omega** (`@future-agi/omega-core`): the agent runtime. Each file runs as an Omega workflow (write → check → scan) with checkpoints saved to SQLite, so a killed run resumes mid-workflow.
-- **Google Gemini** (free tier, via Tirion): `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`, `gemini-3.5-flash`, rotated when one hits its quota.
+- **Models used by Tirion**: Google Gemini free tier (`gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`, `gemini-3.5-flash`, rotated on quota), then `claude-haiku-5-5`.
 - **GitHub Actions**: CI runs typecheck, tests with coverage and the SonarQube scan.
-- **Claude Code** (Anthropic): used to write much of the agent orchestration code (`agents/`, `state/`, `main.ts`).
+- **Claude Code** (Anthropic): used to write the agent orchestration code.
 
 ## 7. License
 MIT ( see [LICENSE](LICENSE) ).
