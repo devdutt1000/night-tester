@@ -957,3 +957,4 @@
 2026-12-23T12:35:33.254Z [reporter] no GitHub remote or GITHUB_TOKEN; report kept locally, no PR
 2026-12-23T12:35:33.257Z [main] morning workflow run by hand after stopping the day run
 2026-12-23T12:35:49.518Z [reporter] wrote reports/morning-2026-12-23.md
+2026-12-23T12:35:53.794Z [reporter] PR failed: HTTP 422 Validation Failed

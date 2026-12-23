@@ -50,17 +50,26 @@ Night Tester uses SQLite (`state/night.db`) for robust checkpointing. Agent task
 - `BRANCH_TARGET`: Target branch coverage percentage.
 - `BASE_BRANCH`: Base git branch.
 
-## 5. Run log
+## 5. Run log and results
 Run logs are written to `runs/night-shift.log` with timestamps.
 
+What actually happened during the hackathon:
+- **Overnight run:** 2026-12-22 16:43 UTC to 2026-12-23 02:04 UTC (9 h 21 min), unattended. It stopped itself at `--until 07:30` IST, wrote `reports/morning-2026-12-23.md` and opened PR #1.
+- **Pull-the-plug:** the run was stopped mid-file with Ctrl+C and restarted. The log shows `resumed 1 interrupted file(s) from checkpoint` and `[omega] resuming workflow after [input]`, and the try was not counted.
+- **Day run (after the quota reset):** more files, then the same morning workflow updated PR #1, which was merged.
+- **Result:** tests for 96 of 205 demo-app files, all passing. Line coverage on `main` went from about 11% to 46.8%.
+
+**Known limit, stated honestly:** the agents use Gemini through Tirion on the free tier. Its daily quota covers only part of the 205 files, so the agents spent much of the night waiting on quota (you can see the model rotation and 15-minute waits in the log). Because of this, the SonarQube quality gate on `main` currently fails on one condition, **coverage on new code (46.8%, gate needs 80%)**. Reliability, security, maintainability, duplication and hotspots all pass. We did not change or weaken the gate. More runs on later days would keep raising coverage.
+
 ## 6. Tools used
-- **Tirion**: Built the demo app, writes all tests at runtime, and generated this README.
+- **Tirion**: Built the demo app, writes all tests at runtime, and generated the first version of this README.
 - **SonarQube Cloud**
 - **Vitest**
 - **better-sqlite3**
-- **Omega** (`@future-agi/omega-core`, being wired in as the agent runtime).
-
-*Claude Code (Anthropic) was used to write parts of the agent orchestration code.*
+- **Omega** (`@future-agi/omega-core`): the agent runtime. Each file runs as an Omega workflow (write → check → scan) with checkpoints saved to SQLite, so a killed run resumes mid-workflow.
+- **Google Gemini** (free tier, via Tirion): `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`, `gemini-3.5-flash`, rotated when one hits its quota.
+- **GitHub Actions**: CI runs typecheck, tests with coverage and the SonarQube scan.
+- **Claude Code** (Anthropic): used to write much of the agent orchestration code (`agents/`, `state/`, `main.ts`).
 
 ## 7. License
 MIT ( see [LICENSE](LICENSE) ).
