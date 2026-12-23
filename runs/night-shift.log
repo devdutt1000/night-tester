@@ -958,3 +958,343 @@
 2026-12-23T12:35:33.257Z [main] morning workflow run by hand after stopping the day run
 2026-12-23T12:35:49.518Z [reporter] wrote reports/morning-2026-12-23.md
 2026-12-23T12:35:53.794Z [reporter] PR failed: HTTP 422 Validation Failed
+2026-12-23T12:55:51.017Z [main] start pid=23020
+2026-12-23T12:55:51.022Z [main] re-queued 2 file(s) that failed only on model quota
+2026-12-23T12:55:51.023Z [main] will wrap up at Wed Dec 23 2026 20:15:00 GMT+0530 (India Standard Time)
+2026-12-23T12:55:51.826Z [scout] read coverage for 205 files from SonarQube; lowest: demo-app/src/billing-types.ts=0%, demo-app/src/fraud-external-connectors.ts=0%, demo-app/src/gift-cards.ts=0%
+2026-12-23T12:55:51.835Z [main] demo-app/src/gift-cards.ts: round 1, try 1/2
+2026-12-23T12:56:55.082Z [writer] demo-app/src/gift-cards.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T12:57:05.723Z [checker] demo-app/src/gift-cards.ts: PASS line coverage 0% -> 100%
+2026-12-23T12:57:05.726Z [reporter] starting SonarQube scan
+2026-12-23T12:58:04.748Z [reporter] SonarQube scan OK
+2026-12-23T12:58:09.772Z [main] demo-app/src/inventory.ts: round 1, try 1/2
+2026-12-23T12:58:59.095Z [writer] demo-app/src/inventory.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T12:59:10.314Z [checker] demo-app/src/inventory.ts: PASS line coverage 0% -> 100%
+2026-12-23T12:59:15.323Z [main] demo-app/src/invoices.ts: round 1, try 1/2
+2026-12-23T13:00:24.397Z [writer] demo-app/src/invoices.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:00:38.109Z [checker] demo-app/src/invoices.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:00:43.123Z [main] demo-app/src/loyalty-points.ts: round 1, try 1/2
+2026-12-23T13:01:31.154Z [writer] demo-app/src/loyalty-points.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:01:42.344Z [checker] demo-app/src/loyalty-points.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:01:47.357Z [main] demo-app/src/money-rounding.ts: round 1, try 1/2
+2026-12-23T13:02:52.856Z [writer] demo-app/src/money-rounding.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:03:03.854Z [checker] demo-app/src/money-rounding.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:03:08.867Z [main] demo-app/src/order-status.ts: round 1, try 1/2
+2026-12-23T13:03:58.071Z [writer] demo-app/src/order-status.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:04:09.879Z [checker] demo-app/src/order-status.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:04:14.901Z [main] demo-app/src/orders.ts: round 1, try 1/2
+2026-12-23T13:05:11.642Z [writer] demo-app/src/orders.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:05:22.649Z [checker] demo-app/src/orders.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:05:27.671Z [main] demo-app/src/pagination.ts: round 1, try 1/2
+2026-12-23T13:06:20.583Z [writer] demo-app/src/pagination.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:06:32.487Z [checker] demo-app/src/pagination.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:06:37.512Z [main] demo-app/src/password-strength.ts: round 1, try 1/2
+2026-12-23T13:07:39.076Z [writer] demo-app/src/password-strength.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:07:50.521Z [checker] demo-app/src/password-strength.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:07:55.535Z [main] demo-app/src/payments-validation.ts: round 1, try 1/2
+2026-12-23T13:09:16.119Z [writer] demo-app/src/payments-validation.ts: tirion (claude-haiku-5-5) status=incomplete exit=1
+2026-12-23T13:09:27.351Z [checker] demo-app/src/payments-validation.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:09:32.358Z [main] demo-app/src/pricing.ts: round 1, try 1/2
+2026-12-23T13:10:21.790Z [writer] demo-app/src/pricing.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:10:33.213Z [checker] demo-app/src/pricing.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:10:38.230Z [main] demo-app/src/product-catalog.ts: round 1, try 1/2
+2026-12-23T13:11:31.008Z [writer] demo-app/src/product-catalog.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:11:42.334Z [checker] demo-app/src/product-catalog.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:11:47.338Z [main] demo-app/src/product-search.ts: round 1, try 1/2
+2026-12-23T13:12:45.433Z [writer] demo-app/src/product-search.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:12:57.237Z [checker] demo-app/src/product-search.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:13:02.251Z [main] demo-app/src/promotions-birthday.ts: round 1, try 1/2
+2026-12-23T13:13:51.855Z [writer] demo-app/src/promotions-birthday.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:14:03.003Z [checker] demo-app/src/promotions-birthday.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:14:08.020Z [main] demo-app/src/promotions-brand.ts: round 1, try 1/2
+2026-12-23T13:15:08.931Z [writer] demo-app/src/promotions-brand.ts: tirion (claude-haiku-5-5) status=incomplete exit=1
+2026-12-23T13:15:20.589Z [checker] demo-app/src/promotions-brand.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:15:25.609Z [main] demo-app/src/promotions-bundle.ts: round 1, try 1/2
+2026-12-23T13:16:22.619Z [writer] demo-app/src/promotions-bundle.ts: tirion (claude-haiku-5-5) status=incomplete exit=1
+2026-12-23T13:16:34.180Z [checker] demo-app/src/promotions-bundle.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:16:39.198Z [main] demo-app/src/promotions-buy-x-get-y.ts: round 1, try 1/2
+2026-12-23T13:18:02.176Z [writer] demo-app/src/promotions-buy-x-get-y.ts: tirion (claude-haiku-5-5) status=incomplete exit=1
+2026-12-23T13:18:14.044Z [checker] demo-app/src/promotions-buy-x-get-y.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:18:19.061Z [main] demo-app/src/promotions-cart-total.ts: round 1, try 1/2
+2026-12-23T13:19:05.441Z [writer] demo-app/src/promotions-cart-total.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:19:17.114Z [checker] demo-app/src/promotions-cart-total.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:19:22.129Z [main] demo-app/src/promotions-category.ts: round 1, try 1/2
+2026-12-23T13:20:09.305Z [writer] demo-app/src/promotions-category.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:20:20.969Z [checker] demo-app/src/promotions-category.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:20:25.985Z [main] demo-app/src/promotions-clearance.ts: round 1, try 1/2
+2026-12-23T13:21:23.724Z [writer] demo-app/src/promotions-clearance.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:21:37.548Z [checker] demo-app/src/promotions-clearance.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:21:42.561Z [main] demo-app/src/promotions-combination-limit.ts: round 1, try 1/2
+2026-12-23T13:22:24.673Z [writer] demo-app/src/promotions-combination-limit.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:22:34.337Z [checker] demo-app/src/promotions-combination-limit.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:22:39.345Z [main] demo-app/src/promotions-combination.ts: round 1, try 1/2
+2026-12-23T13:23:35.954Z [writer] demo-app/src/promotions-combination.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:23:45.377Z [checker] demo-app/src/promotions-combination.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:23:50.393Z [main] demo-app/src/promotions-concurrency.ts: round 1, try 1/2
+2026-12-23T13:24:37.017Z [writer] demo-app/src/promotions-concurrency.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:24:46.682Z [checker] demo-app/src/promotions-concurrency.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:24:51.692Z [main] demo-app/src/promotions-coupons.ts: round 1, try 1/2
+2026-12-23T13:25:39.550Z [writer] demo-app/src/promotions-coupons.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:25:49.185Z [checker] demo-app/src/promotions-coupons.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:25:54.199Z [main] demo-app/src/promotions-engine.ts: round 1, try 1/2
+2026-12-23T13:27:03.461Z [writer] demo-app/src/promotions-engine.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:27:16.957Z [checker] demo-app/src/promotions-engine.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:27:21.974Z [main] demo-app/src/promotions-exclusions.ts: round 1, try 1/2
+2026-12-23T13:28:16.939Z [writer] demo-app/src/promotions-exclusions.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:28:29.866Z [checker] demo-app/src/promotions-exclusions.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:28:34.899Z [main] demo-app/src/promotions-exclusive-category.ts: round 1, try 1/2
+2026-12-23T13:29:22.607Z [writer] demo-app/src/promotions-exclusive-category.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:29:35.106Z [checker] demo-app/src/promotions-exclusive-category.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:29:40.123Z [main] demo-app/src/promotions-first-order.ts: round 1, try 1/2
+2026-12-23T13:30:36.510Z [writer] demo-app/src/promotions-first-order.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:30:53.577Z [checker] demo-app/src/promotions-first-order.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:30:58.603Z [main] demo-app/src/promotions-flash-extension.ts: round 1, try 1/2
+2026-12-23T13:31:41.036Z [writer] demo-app/src/promotions-flash-extension.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:31:54.078Z [checker] demo-app/src/promotions-flash-extension.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:31:59.099Z [main] demo-app/src/promotions-flash-inventory.ts: round 1, try 1/2
+2026-12-23T13:32:40.728Z [writer] demo-app/src/promotions-flash-inventory.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:32:53.767Z [checker] demo-app/src/promotions-flash-inventory.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:32:58.787Z [main] demo-app/src/promotions-flash-multiplier.ts: round 1, try 1/2
+2026-12-23T13:33:50.247Z [writer] demo-app/src/promotions-flash-multiplier.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:34:02.979Z [checker] demo-app/src/promotions-flash-multiplier.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:34:07.993Z [main] demo-app/src/promotions-flash-overlap.ts: round 1, try 1/2
+2026-12-23T13:34:59.127Z [writer] demo-app/src/promotions-flash-overlap.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:35:12.443Z [checker] demo-app/src/promotions-flash-overlap.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:35:17.458Z [main] demo-app/src/promotions-flash-sale.ts: round 1, try 1/2
+2026-12-23T13:36:09.983Z [writer] demo-app/src/promotions-flash-sale.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:36:23.010Z [checker] demo-app/src/promotions-flash-sale.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:36:28.016Z [main] demo-app/src/promotions-geo.ts: round 1, try 1/2
+2026-12-23T13:37:16.216Z [writer] demo-app/src/promotions-geo.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:37:29.255Z [checker] demo-app/src/promotions-geo.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:37:34.268Z [main] demo-app/src/promotions-grace-period.ts: round 1, try 1/2
+2026-12-23T13:38:35.248Z [writer] demo-app/src/promotions-grace-period.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:38:49.116Z [checker] demo-app/src/promotions-grace-period.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:38:54.130Z [main] demo-app/src/promotions-gwp.ts: round 1, try 1/2
+2026-12-23T13:39:43.803Z [writer] demo-app/src/promotions-gwp.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:39:57.556Z [checker] demo-app/src/promotions-gwp.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:40:02.573Z [main] demo-app/src/promotions-loyalty.ts: round 1, try 1/2
+2026-12-23T13:40:47.580Z [writer] demo-app/src/promotions-loyalty.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:41:07.568Z [checker] demo-app/src/promotions-loyalty.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:41:12.578Z [main] demo-app/src/promotions-matrix.ts: round 1, try 1/2
+2026-12-23T13:42:08.944Z [writer] demo-app/src/promotions-matrix.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:42:23.134Z [checker] demo-app/src/promotions-matrix.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:42:28.152Z [main] demo-app/src/promotions-max-discount.ts: round 1, try 1/2
+2026-12-23T13:43:28.434Z [writer] demo-app/src/promotions-max-discount.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:43:42.134Z [checker] demo-app/src/promotions-max-discount.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:43:47.142Z [main] demo-app/src/promotions-milestone.ts: round 1, try 1/2
+2026-12-23T13:44:34.234Z [writer] demo-app/src/promotions-milestone.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:44:49.690Z [checker] demo-app/src/promotions-milestone.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:44:54.702Z [main] demo-app/src/promotions-min-subtotal.ts: round 1, try 1/2
+2026-12-23T13:45:45.417Z [writer] demo-app/src/promotions-min-subtotal.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:45:59.645Z [checker] demo-app/src/promotions-min-subtotal.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:46:04.662Z [main] demo-app/src/promotions-multibuy.ts: round 1, try 1/2
+2026-12-23T13:47:01.806Z [writer] demo-app/src/promotions-multibuy.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:47:18.420Z [checker] demo-app/src/promotions-multibuy.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:47:23.427Z [main] demo-app/src/promotions-payment.ts: round 1, try 1/2
+2026-12-23T13:48:15.573Z [writer] demo-app/src/promotions-payment.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:48:30.038Z [checker] demo-app/src/promotions-payment.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:48:35.051Z [main] demo-app/src/promotions-referral.ts: round 1, try 1/2
+2026-12-23T13:49:24.094Z [writer] demo-app/src/promotions-referral.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:49:41.326Z [checker] demo-app/src/promotions-referral.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:49:46.354Z [main] demo-app/src/promotions-seasonal.ts: round 1, try 1/2
+2026-12-23T13:50:46.707Z [writer] demo-app/src/promotions-seasonal.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:51:03.385Z [checker] demo-app/src/promotions-seasonal.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:51:08.405Z [main] demo-app/src/promotions-segments.ts: round 1, try 1/2
+2026-12-23T13:52:19.784Z [writer] demo-app/src/promotions-segments.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:52:30.926Z [checker] demo-app/src/promotions-segments.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:52:35.934Z [main] demo-app/src/promotions-shipping.ts: round 1, try 1/2
+2026-12-23T13:53:34.051Z [writer] demo-app/src/promotions-shipping.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:53:45.318Z [checker] demo-app/src/promotions-shipping.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:53:50.336Z [main] demo-app/src/promotions-stacking-order.ts: round 1, try 1/2
+2026-12-23T13:54:31.519Z [writer] demo-app/src/promotions-stacking-order.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:54:42.514Z [checker] demo-app/src/promotions-stacking-order.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:54:47.534Z [main] demo-app/src/promotions-stacking.ts: round 1, try 1/2
+2026-12-23T13:55:29.312Z [writer] demo-app/src/promotions-stacking.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:55:40.707Z [checker] demo-app/src/promotions-stacking.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:55:45.716Z [main] demo-app/src/promotions-threshold-gift.ts: round 1, try 1/2
+2026-12-23T13:56:35.327Z [writer] demo-app/src/promotions-threshold-gift.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:56:46.696Z [checker] demo-app/src/promotions-threshold-gift.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:56:51.712Z [main] demo-app/src/promotions-tiered.ts: round 1, try 1/2
+2026-12-23T13:57:41.383Z [writer] demo-app/src/promotions-tiered.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:57:53.162Z [checker] demo-app/src/promotions-tiered.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:57:58.169Z [main] demo-app/src/promotions-time-of-day.ts: round 1, try 1/2
+2026-12-23T13:58:41.891Z [writer] demo-app/src/promotions-time-of-day.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T13:58:53.306Z [checker] demo-app/src/promotions-time-of-day.ts: PASS line coverage 0% -> 100%
+2026-12-23T13:58:58.322Z [main] demo-app/src/promotions-types.ts: round 1, try 1/2
+2026-12-23T13:59:51.894Z [writer] demo-app/src/promotions-types.ts: tirion (claude-haiku-5-5) status=incomplete exit=1
+2026-12-23T14:00:03.070Z [checker] demo-app/src/promotions-types.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:00:08.089Z [main] demo-app/src/promotions-usage-cap.ts: round 1, try 1/2
+2026-12-23T14:00:56.965Z [writer] demo-app/src/promotions-usage-cap.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:01:08.502Z [checker] demo-app/src/promotions-usage-cap.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:01:13.515Z [main] demo-app/src/promotions-volume.ts: round 1, try 1/2
+2026-12-23T14:02:00.178Z [writer] demo-app/src/promotions-volume.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:02:11.597Z [checker] demo-app/src/promotions-volume.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:02:16.613Z [main] demo-app/src/ratings.ts: round 1, try 1/2
+2026-12-23T14:03:10.441Z [writer] demo-app/src/ratings.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:03:21.983Z [checker] demo-app/src/ratings.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:03:27.000Z [main] demo-app/src/recommendations.ts: round 1, try 1/2
+2026-12-23T14:04:30.387Z [writer] demo-app/src/recommendations.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:04:42.318Z [checker] demo-app/src/recommendations.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:04:47.329Z [main] demo-app/src/refunds.ts: round 1, try 1/2
+2026-12-23T14:05:39.243Z [writer] demo-app/src/refunds.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:05:51.034Z [checker] demo-app/src/refunds.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:05:56.051Z [main] demo-app/src/returns.ts: round 1, try 1/2
+2026-12-23T14:06:46.851Z [writer] demo-app/src/returns.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:06:58.861Z [checker] demo-app/src/returns.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:07:03.874Z [main] demo-app/src/reviews.ts: round 1, try 1/2
+2026-12-23T14:07:57.463Z [writer] demo-app/src/reviews.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:08:09.485Z [checker] demo-app/src/reviews.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:08:14.504Z [main] demo-app/src/shipping.ts: round 1, try 1/2
+2026-12-23T14:09:07.436Z [writer] demo-app/src/shipping.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:09:19.474Z [checker] demo-app/src/shipping.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:09:24.488Z [main] demo-app/src/sorting.ts: round 1, try 1/2
+2026-12-23T14:10:06.687Z [writer] demo-app/src/sorting.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:10:18.610Z [checker] demo-app/src/sorting.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:10:23.621Z [main] demo-app/src/tax.ts: round 1, try 1/2
+2026-12-23T14:11:16.638Z [writer] demo-app/src/tax.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:11:29.148Z [checker] demo-app/src/tax.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:11:34.165Z [main] demo-app/src/types.ts: round 1, try 1/2
+2026-12-23T14:12:22.474Z [writer] demo-app/src/types.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:12:34.372Z [checker] demo-app/src/types.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:12:39.383Z [main] demo-app/src/user-validation.ts: round 1, try 1/2
+2026-12-23T14:13:21.315Z [writer] demo-app/src/user-validation.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:13:33.373Z [checker] demo-app/src/user-validation.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:13:38.381Z [main] demo-app/src/warehouse-aisle-safety.ts: round 1, try 1/2
+2026-12-23T14:14:15.979Z [writer] demo-app/src/warehouse-aisle-safety.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:14:28.008Z [checker] demo-app/src/warehouse-aisle-safety.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:14:33.012Z [main] demo-app/src/warehouse-barcode-validation.ts: round 1, try 1/2
+2026-12-23T14:15:20.378Z [writer] demo-app/src/warehouse-barcode-validation.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:15:32.461Z [checker] demo-app/src/warehouse-barcode-validation.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:15:37.474Z [main] demo-app/src/warehouse-bin-allocation.ts: round 1, try 1/2
+2026-12-23T14:16:16.410Z [writer] demo-app/src/warehouse-bin-allocation.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:16:29.185Z [checker] demo-app/src/warehouse-bin-allocation.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:16:34.191Z [main] demo-app/src/warehouse-bin-capacity.ts: round 1, try 1/2
+2026-12-23T14:17:27.911Z [writer] demo-app/src/warehouse-bin-capacity.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:17:40.058Z [checker] demo-app/src/warehouse-bin-capacity.ts: PASS line coverage 0% -> 96.15%
+2026-12-23T14:17:45.065Z [main] demo-app/src/warehouse-bin-proximity.ts: round 1, try 1/2
+2026-12-23T14:18:37.177Z [writer] demo-app/src/warehouse-bin-proximity.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:18:49.406Z [checker] demo-app/src/warehouse-bin-proximity.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:18:54.425Z [main] demo-app/src/warehouse-bin-restock.ts: round 1, try 1/2
+2026-12-23T14:19:49.032Z [writer] demo-app/src/warehouse-bin-restock.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:20:01.332Z [checker] demo-app/src/warehouse-bin-restock.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:20:06.351Z [main] demo-app/src/warehouse-carrier-filtering.ts: round 1, try 1/2
+2026-12-23T14:20:45.576Z [writer] demo-app/src/warehouse-carrier-filtering.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:20:58.185Z [checker] demo-app/src/warehouse-carrier-filtering.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:21:03.193Z [main] demo-app/src/warehouse-carrier-ranking.ts: round 1, try 1/2
+2026-12-23T14:21:49.009Z [writer] demo-app/src/warehouse-carrier-ranking.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:22:01.559Z [checker] demo-app/src/warehouse-carrier-ranking.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:22:06.566Z [main] demo-app/src/warehouse-carrier-selection.ts: round 1, try 1/2
+2026-12-23T14:23:09.379Z [writer] demo-app/src/warehouse-carrier-selection.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:23:21.770Z [checker] demo-app/src/warehouse-carrier-selection.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:23:26.791Z [main] demo-app/src/warehouse-carrier-surcharge.ts: round 1, try 1/2
+2026-12-23T14:24:04.634Z [writer] demo-app/src/warehouse-carrier-surcharge.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:24:17.013Z [checker] demo-app/src/warehouse-carrier-surcharge.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:24:22.018Z [main] demo-app/src/warehouse-cold-chain.ts: round 1, try 1/2
+2026-12-23T14:25:02.927Z [writer] demo-app/src/warehouse-cold-chain.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:25:15.623Z [checker] demo-app/src/warehouse-cold-chain.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:25:20.627Z [main] demo-app/src/warehouse-consignment-stock.ts: round 1, try 1/2
+2026-12-23T14:26:04.863Z [writer] demo-app/src/warehouse-consignment-stock.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:26:17.532Z [checker] demo-app/src/warehouse-consignment-stock.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:26:22.539Z [main] demo-app/src/warehouse-cross-dock-timing.ts: round 1, try 1/2
+2026-12-23T14:27:07.646Z [writer] demo-app/src/warehouse-cross-dock-timing.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:27:21.640Z [checker] demo-app/src/warehouse-cross-dock-timing.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:27:26.663Z [main] demo-app/src/warehouse-cross-dock.ts: round 1, try 1/2
+2026-12-23T14:28:26.890Z [writer] demo-app/src/warehouse-cross-dock.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:28:43.773Z [checker] demo-app/src/warehouse-cross-dock.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:28:48.788Z [main] demo-app/src/warehouse-cycle-count.ts: round 1, try 1/2
+2026-12-23T14:29:38.524Z [writer] demo-app/src/warehouse-cycle-count.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:29:56.119Z [checker] demo-app/src/warehouse-cycle-count.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:30:01.136Z [main] demo-app/src/warehouse-delivery-slot.ts: round 1, try 1/2
+2026-12-23T14:30:54.245Z [writer] demo-app/src/warehouse-delivery-slot.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:31:08.966Z [checker] demo-app/src/warehouse-delivery-slot.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:31:13.979Z [main] demo-app/src/warehouse-disposal.ts: round 1, try 1/2
+2026-12-23T14:31:59.943Z [main] start pid=24588
+2026-12-23T14:31:59.945Z [main] resumed 1 interrupted file(s) from checkpoint
+2026-12-23T14:31:59.946Z [main] will wrap up at Wed Dec 23 2026 20:35:00 GMT+0530 (India Standard Time)
+2026-12-23T14:32:00.742Z [scout] read coverage for 205 files from SonarQube; lowest: demo-app/src/billing-types.ts=0%, demo-app/src/fraud-external-connectors.ts=0%, demo-app/src/inventory.ts=0%
+2026-12-23T14:32:00.784Z [main] demo-app/src/warehouse-disposal.ts: round 1, try 1/2
+2026-12-23T14:32:00.791Z [omega] demo-app/src/warehouse-disposal.ts: resuming workflow after [input]
+2026-12-23T14:32:59.764Z [writer] demo-app/src/warehouse-disposal.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:33:16.543Z [checker] demo-app/src/warehouse-disposal.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:33:21.566Z [main] demo-app/src/warehouse-dock-assignment.ts: round 1, try 1/2
+2026-12-23T14:34:08.093Z [writer] demo-app/src/warehouse-dock-assignment.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:34:25.624Z [checker] demo-app/src/warehouse-dock-assignment.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:34:30.636Z [main] demo-app/src/warehouse-hazard-storage.ts: round 1, try 1/2
+2026-12-23T14:35:22.473Z [writer] demo-app/src/warehouse-hazard-storage.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:35:38.904Z [checker] demo-app/src/warehouse-hazard-storage.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:35:43.924Z [main] demo-app/src/warehouse-inventory-audit.ts: round 1, try 1/2
+2026-12-23T14:36:28.242Z [writer] demo-app/src/warehouse-inventory-audit.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:36:49.910Z [checker] demo-app/src/warehouse-inventory-audit.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:36:54.935Z [main] demo-app/src/warehouse-packing-cost.ts: round 1, try 1/2
+2026-12-23T14:37:48.965Z [writer] demo-app/src/warehouse-packing-cost.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:38:04.941Z [checker] demo-app/src/warehouse-packing-cost.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:38:09.949Z [main] demo-app/src/warehouse-packing-fragile.ts: round 1, try 1/2
+2026-12-23T14:39:01.624Z [writer] demo-app/src/warehouse-packing-fragile.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:39:15.671Z [checker] demo-app/src/warehouse-packing-fragile.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:39:20.688Z [main] demo-app/src/warehouse-packing-multibox.ts: round 1, try 1/2
+2026-12-23T14:40:34.302Z [writer] demo-app/src/warehouse-packing-multibox.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:40:55.771Z [checker] demo-app/src/warehouse-packing-multibox.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:41:00.788Z [main] demo-app/src/warehouse-packing-selection.ts: round 1, try 1/2
+2026-12-23T14:42:29.884Z [writer] demo-app/src/warehouse-packing-selection.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:42:49.702Z [checker] demo-app/src/warehouse-packing-selection.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:42:54.716Z [main] demo-app/src/warehouse-pallet-stacking.ts: round 1, try 1/2
+2026-12-23T14:43:44.131Z [writer] demo-app/src/warehouse-pallet-stacking.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:44:01.838Z [checker] demo-app/src/warehouse-pallet-stacking.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:44:06.862Z [main] demo-app/src/warehouse-picklist-batching.ts: round 1, try 1/2
+2026-12-23T14:45:10.469Z [writer] demo-app/src/warehouse-picklist-batching.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:45:29.903Z [checker] demo-app/src/warehouse-picklist-batching.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:45:34.911Z [main] demo-app/src/warehouse-picklist-ordering.ts: round 1, try 1/2
+2026-12-23T14:46:14.685Z [writer] demo-app/src/warehouse-picklist-ordering.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:46:30.145Z [checker] demo-app/src/warehouse-picklist-ordering.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:46:35.158Z [main] demo-app/src/warehouse-picklist-priority.ts: round 1, try 1/2
+2026-12-23T14:47:24.918Z [writer] demo-app/src/warehouse-picklist-priority.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:47:43.798Z [checker] demo-app/src/warehouse-picklist-priority.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:47:48.812Z [main] demo-app/src/warehouse-picklist-zones.ts: round 1, try 1/2
+2026-12-23T14:48:41.885Z [writer] demo-app/src/warehouse-picklist-zones.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:48:57.848Z [checker] demo-app/src/warehouse-picklist-zones.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:49:02.863Z [main] demo-app/src/warehouse-qc-inspection.ts: round 1, try 1/2
+2026-12-23T14:50:02.938Z [writer] demo-app/src/warehouse-qc-inspection.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:50:16.861Z [checker] demo-app/src/warehouse-qc-inspection.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:50:21.877Z [main] demo-app/src/warehouse-returns-processing.ts: round 1, try 1/2
+2026-12-23T14:51:11.656Z [writer] demo-app/src/warehouse-returns-processing.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:51:25.277Z [checker] demo-app/src/warehouse-returns-processing.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:51:30.297Z [main] demo-app/src/warehouse-seasonal-slotting.ts: round 1, try 1/2
+2026-12-23T14:52:15.293Z [writer] demo-app/src/warehouse-seasonal-slotting.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:52:29.405Z [checker] demo-app/src/warehouse-seasonal-slotting.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:52:34.424Z [main] demo-app/src/warehouse-slot-capacity.ts: round 1, try 1/2
+2026-12-23T14:53:19.185Z [writer] demo-app/src/warehouse-slot-capacity.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:53:32.839Z [checker] demo-app/src/warehouse-slot-capacity.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:53:37.858Z [main] demo-app/src/warehouse-slot-scheduling.ts: round 1, try 1/2
+2026-12-23T14:54:22.744Z [writer] demo-app/src/warehouse-slot-scheduling.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:54:36.516Z [checker] demo-app/src/warehouse-slot-scheduling.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:54:41.531Z [main] demo-app/src/warehouse-slot-window.ts: round 1, try 1/2
+2026-12-23T14:55:30.161Z [writer] demo-app/src/warehouse-slot-window.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:55:44.125Z [checker] demo-app/src/warehouse-slot-window.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:55:49.139Z [main] demo-app/src/warehouse-staging-area.ts: round 1, try 1/2
+2026-12-23T14:56:31.722Z [writer] demo-app/src/warehouse-staging-area.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:56:45.553Z [checker] demo-app/src/warehouse-staging-area.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:56:50.563Z [main] demo-app/src/warehouse-stock-transfer.ts: round 1, try 1/2
+2026-12-23T14:57:36.545Z [writer] demo-app/src/warehouse-stock-transfer.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T14:57:50.918Z [checker] demo-app/src/warehouse-stock-transfer.ts: PASS line coverage 0% -> 100%
+2026-12-23T14:57:50.921Z [reporter] starting SonarQube scan
+2026-12-23T14:58:48.466Z [reporter] SonarQube scan OK
+2026-12-23T14:58:53.485Z [main] demo-app/src/warehouse-transfer-batches.ts: round 1, try 1/2
+2026-12-23T14:59:46.178Z [writer] demo-app/src/warehouse-transfer-batches.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T15:00:07.366Z [checker] demo-app/src/warehouse-transfer-batches.ts: PASS line coverage 0% -> 100%
+2026-12-23T15:00:12.379Z [main] demo-app/src/warehouse-transfer-compliance.ts: round 1, try 1/2
+2026-12-23T15:01:11.251Z [writer] demo-app/src/warehouse-transfer-compliance.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T15:01:29.821Z [checker] demo-app/src/warehouse-transfer-compliance.ts: PASS line coverage 0% -> 100%
+2026-12-23T15:01:34.833Z [main] demo-app/src/warehouse-transfer-replenish.ts: round 1, try 1/2
+2026-12-23T15:02:23.975Z [writer] demo-app/src/warehouse-transfer-replenish.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T15:02:45.296Z [checker] demo-app/src/warehouse-transfer-replenish.ts: PASS line coverage 0% -> 100%
+2026-12-23T15:02:50.305Z [main] demo-app/src/warehouse-transfer-routing.ts: round 1, try 1/2
+2026-12-23T15:03:34.430Z [writer] demo-app/src/warehouse-transfer-routing.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T15:03:49.381Z [checker] demo-app/src/warehouse-transfer-routing.ts: PASS line coverage 0% -> 100%
+2026-12-23T15:03:54.398Z [main] demo-app/src/warehouse-types.ts: round 1, try 1/2
+2026-12-23T15:04:35.481Z [writer] demo-app/src/warehouse-types.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T15:04:50.172Z [checker] demo-app/src/warehouse-types.ts: PASS line coverage 0% -> 100%
+2026-12-23T15:04:55.183Z [main] demo-app/src/wishlist.ts: round 1, try 1/2
+2026-12-23T15:05:36.024Z [writer] demo-app/src/wishlist.ts: tirion (claude-haiku-5-5) status=completed exit=0
+2026-12-23T15:05:53.597Z [checker] demo-app/src/wishlist.ts: PASS line coverage 0% -> 100%
+2026-12-23T15:05:58.603Z [main] reached --until 20:35, writing report with queue empty
+2026-12-23T15:05:58.609Z [reporter] wrote reports/morning-2026-12-23.md
